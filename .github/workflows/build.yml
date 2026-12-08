@@ -19,7 +19,7 @@ on:
 jobs:
   # Job 1: Build, Test, and Package the Linux version
   build_linux:
-    runs-on: ubuntu-24.04
+    runs-on: self-hosted
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
